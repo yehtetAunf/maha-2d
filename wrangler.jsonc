@@ -1,0 +1,1 @@
+{"name":"maha-2d","main":"src/index.js","compatibility_date":"2026-07-18","kv_namespaces":[{"binding":"KV_BINDING","id":"2ca8a4d33dc948dfa15090d6a7c21474"}],"durable_objects":{"bindings":[{"name":"ROUND_ALARMS","class_name":"RoundAlarm"}]},"migrations":[{"tag":"v1","new_sqlite_classes":["RoundAlarm"]}],"triggers":{"crons":["* * * * *"]}}

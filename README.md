@@ -1,0 +1,2 @@
+# MAHA 2D — demo
+Independent Cloudflare Worker + KV + Durable Object. Six scheduled random practice results, Myanmar time. No real market feed, betting, or administrator-controlled outcomes. KV is eventually consistent; published results may appear late. Upload extracted files (including src folder) to GitHub, connect repository in Cloudflare Workers Builds, deploy command `npx wrangler deploy`. Cron initializes the alarm. First deployment may generate practice results for elapsed rounds that day. No admin panel or APK in this version. Not tested on Cloudflare.
